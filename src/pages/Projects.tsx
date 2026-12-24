@@ -29,14 +29,14 @@ export function Projects() {
           transition={{ duration: 0.4 }}
           className="max-w-3xl"
         >
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-slate-900">
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-cyan-400">
             <FolderGit2 className="h-3.5 w-3.5" />
             Portfolio Gallery
           </span>
-          <h1 className="mt-2 font-display text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">
+          <h1 className="mt-2 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">
             Projects
           </h1>
-          <p className="mt-4 text-base font-medium leading-relaxed text-slate-900">
+          <p className="mt-4 text-base leading-relaxed text-slate-300">
             Selected work across Computer Vision, Data Analytics, Business Intelligence,
             and Embedded Robotics.
           </p>

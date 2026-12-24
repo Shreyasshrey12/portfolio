@@ -48,7 +48,7 @@ export function App() {
         <ScrollToTop />
         <ScrollProgress />
         <CustomCursor />
-        <div className="flex min-h-screen flex-col bg-[#39ff14] text-slate-950">
+        <div className="flex min-h-screen flex-col bg-[#05070e] text-slate-100">
           <Navbar />
           <main className="flex-1">
             <AnimatedRoutes />
