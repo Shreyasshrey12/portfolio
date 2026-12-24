@@ -32,8 +32,8 @@ export function Navbar() {
     <header
       className={`sticky top-0 z-50 w-full transition-all duration-300 ${
         scrolled
-          ? 'border-b border-slate-800/80 bg-[#05070e]/80 backdrop-blur-xl shadow-lg shadow-black/30'
-          : 'border-b border-transparent bg-transparent'
+          ? 'border-b border-slate-800/80 bg-[#05070e]/90 backdrop-blur-xl shadow-lg shadow-black/30'
+          : 'border-b border-slate-900/40 bg-[#05070e]/85 backdrop-blur-md'
       }`}
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">

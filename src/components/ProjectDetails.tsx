@@ -45,15 +45,15 @@ export function ProjectDetails({ project }: ProjectDetailsProps) {
         transition={{ duration: 0.4 }}
         className="space-y-4"
       >
-        <span className="inline-flex items-center rounded-full border border-cyan-500/30 bg-cyan-500/10 px-3.5 py-1 text-xs font-medium text-cyan-300">
+        <span className="inline-flex items-center rounded-full border border-slate-950/20 bg-slate-950/90 px-3.5 py-1 text-xs font-medium text-cyan-300">
           {project.category}
         </span>
 
-        <h1 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+        <h1 className="font-display text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">
           {project.title}
         </h1>
 
-        <p className="max-w-3xl text-base leading-relaxed text-slate-300 sm:text-lg">
+        <p className="max-w-3xl text-base font-medium leading-relaxed text-slate-900 sm:text-lg">
           {project.description}
         </p>
       </motion.div>

@@ -86,13 +86,10 @@ export function Home() {
   return (
     <PageTransition>
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-slate-800/60">
+      <section className="relative overflow-hidden border-b border-slate-950/15">
         {/* Subtle Ambient Background */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-          <div className="bg-grid-pattern absolute inset-0 opacity-30" />
-          <div className="absolute -left-24 top-8 h-96 w-96 rounded-full bg-blue-600/15 blur-[130px]" />
-          <div className="absolute right-0 top-16 h-96 w-96 rounded-full bg-cyan-500/10 blur-[130px]" />
-          <div className="absolute bottom-0 left-1/3 h-72 w-72 rounded-full bg-violet-600/10 blur-[130px]" />
+          <div className="bg-grid-pattern absolute inset-0 opacity-20" />
         </div>
 
         <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
@@ -103,7 +100,7 @@ export function Home() {
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4 }}
-                className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-medium text-emerald-300"
+                className="inline-flex items-center gap-2 rounded-full border border-slate-950/20 bg-slate-950/90 px-3.5 py-1.5 text-xs font-medium text-emerald-300"
               >
                 <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
                 <span>Available for Opportunities</span>
@@ -113,9 +110,9 @@ export function Home() {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.45, delay: 0.05 }}
-                className="mt-6 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl"
+                className="mt-6 font-display text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl lg:text-6xl"
               >
-                Hi, I&apos;m <span className="text-gradient">{profile.name}</span>
+                Hi, I&apos;m <span className="underline decoration-slate-950/40 decoration-4 underline-offset-8">{profile.name}</span>
               </motion.h1>
 
               {/* Animated Role Titles */}
@@ -127,7 +124,7 @@ export function Home() {
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -14 }}
                     transition={{ duration: 0.35 }}
-                    className="font-display text-xl font-semibold text-cyan-300 sm:text-2xl"
+                    className="font-display text-xl font-bold text-slate-900 sm:text-2xl"
                   >
                     {profile.titles[titleIndex]}
                   </motion.p>
@@ -138,7 +135,7 @@ export function Home() {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.45, delay: 0.12 }}
-                className="mt-4 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg"
+                className="mt-4 max-w-2xl text-base font-medium leading-relaxed text-slate-900 sm:text-lg"
               >
                 {profile.heroIntro}
               </motion.p>
@@ -173,22 +170,22 @@ export function Home() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.5, delay: 0.25 }}
-                className="mt-7 flex flex-wrap items-center gap-6 text-sm text-slate-400"
+                className="mt-7 flex flex-wrap items-center gap-6 text-sm font-medium text-slate-900"
               >
                 <a
                   href={profile.personalInfo.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 transition-colors hover:text-cyan-300"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-slate-950"
                 >
-                  <Linkedin className="h-4 w-4 text-blue-400" />
+                  <Linkedin className="h-4 w-4 text-slate-950" />
                   <span>LinkedIn</span>
                 </a>
                 <a
                   href={`mailto:${profile.personalInfo.email}`}
-                  className="inline-flex items-center gap-2 transition-colors hover:text-cyan-300"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-slate-950"
                 >
-                  <Mail className="h-4 w-4 text-cyan-400" />
+                  <Mail className="h-4 w-4 text-slate-950" />
                   <span>{profile.personalInfo.email}</span>
                 </a>
               </motion.div>
@@ -311,17 +308,17 @@ export function Home() {
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-cyan-400">
+            <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-slate-900">
               <Sparkles className="h-3.5 w-3.5" />
               What I Do
             </span>
-            <h2 className="mt-2 font-display text-3xl font-bold text-white sm:text-4xl">
+            <h2 className="mt-2 font-display text-3xl font-bold text-slate-950 sm:text-4xl">
               Core Focus Areas
             </h2>
           </div>
           <Link
             to="/skills"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-cyan-300 hover:text-cyan-200"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-950 hover:underline"
           >
             <span>Explore Technical Skills</span>
             <ArrowRight className="h-4 w-4" />
@@ -361,17 +358,17 @@ export function Home() {
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-blue-400">
+            <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-slate-900">
               <Cpu className="h-3.5 w-3.5" />
               Selected Work
             </span>
-            <h2 className="mt-2 font-display text-3xl font-bold text-white sm:text-4xl">
+            <h2 className="mt-2 font-display text-3xl font-bold text-slate-950 sm:text-4xl">
               Featured Projects
             </h2>
           </div>
           <Link
             to="/projects"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-cyan-300 hover:text-cyan-200"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-950 hover:underline"
           >
             <span>View All Projects</span>
             <ArrowRight className="h-4 w-4" />

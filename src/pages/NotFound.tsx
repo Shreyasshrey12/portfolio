@@ -9,14 +9,14 @@ export function NotFound() {
   return (
     <PageTransition>
       <div className="mx-auto flex min-h-[70vh] max-w-3xl flex-col items-center justify-center px-4 py-20 text-center">
-        <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-cyan-500/30 bg-cyan-500/10 text-cyan-300">
+        <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-slate-950/20 bg-slate-950 text-cyan-300">
           <Compass className="h-8 w-8" />
         </div>
-        <p className="mt-6 font-display text-6xl font-bold text-gradient">404</p>
-        <h1 className="mt-3 font-display text-2xl font-bold text-white sm:text-3xl">
+        <p className="mt-6 font-display text-6xl font-bold text-slate-950">404</p>
+        <h1 className="mt-3 font-display text-2xl font-bold text-slate-950 sm:text-3xl">
           Page Not Found
         </h1>
-        <p className="mt-3 max-w-md text-sm text-slate-400 sm:text-base">
+        <p className="mt-3 max-w-md text-sm font-medium text-slate-900 sm:text-base">
           The route you requested does not exist or has been moved.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">

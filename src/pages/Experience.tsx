@@ -20,14 +20,14 @@ export function Experience() {
           transition={{ duration: 0.4 }}
           className="max-w-3xl"
         >
-          <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-cyan-400">
+          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-slate-900">
             <Briefcase className="h-3.5 w-3.5" />
             Career Journey
           </span>
-          <h1 className="mt-2 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">
+          <h1 className="mt-2 font-display text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">
             Professional Experience
           </h1>
-          <p className="mt-4 text-base leading-relaxed text-slate-300">
+          <p className="mt-4 text-base font-medium leading-relaxed text-slate-900">
             Hands-on roles spanning data analytics, business intelligence dashboards,
             workflow automation, and embedded hardware systems.
           </p>

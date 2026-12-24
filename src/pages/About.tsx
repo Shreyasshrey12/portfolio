@@ -21,11 +21,11 @@ export function About() {
           transition={{ duration: 0.4 }}
           className="max-w-3xl"
         >
-          <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-cyan-400">
+          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-slate-900">
             <User className="h-3.5 w-3.5" />
             About Me
           </span>
-          <h1 className="mt-2 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">
+          <h1 className="mt-2 font-display text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">
             Get to Know Me
           </h1>
         </motion.div>
@@ -101,8 +101,8 @@ export function About() {
         {/* Education Timeline */}
         <section className="mt-16">
           <div className="flex items-center gap-2.5">
-            <GraduationCap className="h-6 w-6 text-cyan-400" />
-            <h2 className="font-display text-2xl font-bold text-white sm:text-3xl">
+            <GraduationCap className="h-6 w-6 text-slate-950" />
+            <h2 className="font-display text-2xl font-bold text-slate-950 sm:text-3xl">
               Education Timeline
             </h2>
           </div>
@@ -150,8 +150,8 @@ export function About() {
         {/* Certifications */}
         <section className="mt-16">
           <div className="flex items-center gap-2.5">
-            <Award className="h-6 w-6 text-violet-400" />
-            <h2 className="font-display text-2xl font-bold text-white sm:text-3xl">
+            <Award className="h-6 w-6 text-slate-950" />
+            <h2 className="font-display text-2xl font-bold text-slate-950 sm:text-3xl">
               Certifications
             </h2>
           </div>
