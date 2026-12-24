@@ -5,6 +5,7 @@ import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
 import { ScrollProgress } from './components/ScrollProgress'
 import { CustomCursor } from './components/CustomCursor'
+import { WelcomeLoader } from './components/WelcomeLoader'
 import { Home } from './pages/Home'
 import { About } from './pages/About'
 import { Experience } from './pages/Experience'
@@ -45,6 +46,7 @@ export function App() {
   return (
     <MotionConfig reducedMotion="user">
       <BrowserRouter>
+        <WelcomeLoader />
         <ScrollToTop />
         <ScrollProgress />
         <CustomCursor />
